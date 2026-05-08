@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualizador RA - Minha Casa 55m2</title>
+    <!-- Importa o componente do Google para RA -->
+    <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+    <style>
+        body { margin: 0; font-family: sans-serif; }
+        model-viewer {
+            width: 100vw;
+            height: 100vh;
+            background-color: #f0f0f0;
+        }
+        .ar-button {
+            background-color: #007bff;
+            border-radius: 4px;
+            border: none;
+            position: absolute;
+            bottom: 16px;
+            right: 16px;
+            padding: 12px 24px;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- O MODELO 3D -->
+    <!-- Substitua 'sua_casa.glb' pelo link do seu arquivo -->
+    <model-viewer 
+        src="sua_casa.glb" 
+        ios-src="sua_casa.usdz"
+        alt="Modelo 3D da casa de 55m2"
+        ar
+        ar-modes="webxr scene-viewer quick-look"
+        camera-controls
+        shadow-intensity="1"
+        auto-rotate>
+        
+        <button slot="ar-button" class="ar-button">
+            VER NO MEU TERRENO
+        </button>
+    </model-viewer>
+
+</body>
+</html>
